@@ -1,5 +1,12 @@
 [
   {
+    "bindings": {
+      "ctrl-'": "terminal_panel::Toggle",
+      "ctrl-alt-+": "workspace::IncreaseActiveDockSize",
+      "ctrl-alt--": "workspace::DecreaseActiveDockSize",
+    },
+  },
+  {
     "context": "Workspace && vim_mode == normal",
     "bindings": {
       "space t n": "workspace::NewFile",
@@ -76,6 +83,8 @@
   {
     "unbind": {
       "ctrl-q": "zed::Quit",
+      "ctrl-o": "workspace::OpenFiles",
+      "ctrl-alt-,": "zed::OpenSettingsFile",
     },
   },
   {
@@ -92,6 +101,12 @@
   },
   {
     "context": "VimControl && !menu",
+    "bindings": {
+      "h": null,
+      "j": null,
+      "k": null,
+      "l": null,
+    },
     "unbind": {
       "ctrl-o": "pane::GoBack",
     },
@@ -103,9 +118,7 @@
     },
   },
   {
-    "unbind": {
-      "ctrl-alt-,": "zed::OpenSettingsFile",
-    },
+    "unbind": {},
   },
   {
     "context": "Terminal",
@@ -117,11 +130,6 @@
     "context": "Workspace",
     "unbind": {
       "ctrl-`": "terminal_panel::Toggle",
-    },
-  },
-  {
-    "unbind": {
-      "ctrl-o": "workspace::OpenFiles",
     },
   },
 ]
