@@ -30,6 +30,8 @@
   {
     "context": "Editor && vim_mode == normal && !menu",
     "bindings": {
+      "shift-alt-up": "editor::AddSelectionAbove",
+      "shift-alt-down": "editor::AddSelectionBelow",
       "alt-shift-left": "pane::SwapItemLeft",
       "alt-shift-right": "pane::SwapItemRight",
     },
