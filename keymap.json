@@ -1,5 +1,11 @@
 [
   {
+    "context": "Editor && vim_mode == visual && !VimWaiting && !menu",
+    "bindings": {
+      "alt-d": "vim::SelectNext",
+    },
+  },
+  {
     "bindings": {
       "ctrl-'": "terminal_panel::Toggle",
       "ctrl-alt-+": "workspace::IncreaseActiveDockSize",
